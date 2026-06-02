@@ -1,0 +1,41 @@
+{
+  "todos": [
+    {
+      "isDone": false,
+      "content": "ㅁㄴㅇㄻ",
+      "createdDate": 1780377410672,
+      "id": "7JNA0wIo82A"
+    },
+    {
+      "isDone": false,
+      "content": "ㅁㅇㄴㄻㅁㄻㄻ",
+      "createdDate": 1780377412690,
+      "id": "SOMdxHquL_E"
+    },
+    {
+      "isDone": false,
+      "content": "ㅁㅇㄻ",
+      "createdDate": 1780377522347,
+      "id": "P_1KADXnqhQ"
+    },
+    {
+      "isDone": false,
+      "content": "react",
+      "createdDate": 1780378241465,
+      "id": "1fBS-OpilmQ"
+    },
+    {
+      "isDone": false,
+      "content": "OS",
+      "createdDate": 1780378245644,
+      "id": "cOZZ8qQsUdo"
+    },
+    {
+      "isDone": false,
+      "content": "Database",
+      "createdDate": 1780378248461,
+      "id": "15UqKFR3X5U"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
